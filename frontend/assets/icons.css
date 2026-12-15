@@ -1,0 +1,71 @@
+/**
+ * Earth Intelligence — Icon Styling Tokens & Visual Geometry
+ * ==========================================================
+ * Standards for precision vector alignment, optical sizing, and status states.
+ * Colors adhere strictly to the Earth Intelligence Cartographic Palette.
+ */
+:root {
+  --ei-ink: #171916;
+  --ei-forest: #254735;
+  --ei-field: #59745C;
+  --ei-paper: #F0E9DC;
+  --ei-mineral: #D7D3C7;
+  --ei-orange: #D96B43;
+  --ei-grey: #85877F;
+}
+
+.ei-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.15em;
+  height: 1.15em;
+  vertical-align: -0.15em;
+  flex-shrink: 0;
+  stroke-width: 1.65;
+  transition: transform 0.2s ease, stroke 0.2s ease, opacity 0.2s ease;
+}
+
+/* Optical Standard Sizes */
+.ei-icon-xs { width: 12px; height: 12px; }
+.ei-icon-sm { width: 14px; height: 14px; }
+.ei-icon-md { width: 18px; height: 18px; }
+.ei-icon-lg { width: 24px; height: 24px; }
+.ei-icon-xl { width: 32px; height: 32px; }
+
+/* Thematic Color Utility Overrides — Earth Intelligence Palette */
+.ei-icon-ink     { color: #171916; }
+.ei-icon-forest  { color: #254735; }
+.ei-icon-field   { color: #59745C; }
+.ei-icon-paper   { color: #F0E9DC; }
+.ei-icon-mineral { color: #D7D3C7; }
+.ei-icon-orange  { color: #D96B43; }
+.ei-icon-grey    { color: #85877F; }
+
+/* Backward Compatibility Aliases for Legacy Template Classes */
+.ei-icon-emerald { color: #59745C; }
+.ei-icon-cyan    { color: #254735; }
+.ei-icon-sky     { color: #85877F; }
+.ei-icon-amber   { color: #D96B43; }
+.ei-icon-rose    { color: #D96B43; }
+.ei-icon-muted   { color: #85877F; }
+.ei-icon-dim     { color: #85877F; }
+
+/* Status & Interaction States */
+.ei-icon.spin {
+  animation: ei-spin 1.2s linear infinite;
+}
+
+.ei-icon.pulse {
+  animation: ei-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes ei-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes ei-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%      { opacity: 0.55; transform: scale(0.94); }
+}

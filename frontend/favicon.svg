@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="none">
+  <!-- Warm Paper Substrate -->
+  <circle cx="16" cy="16" r="15" fill="#F0E9DC"/>
+  <!-- Ink Charcoal Border -->
+  <circle cx="16" cy="16" r="14" stroke="#171916" stroke-width="2"/>
+  <!-- Topographic Contour (Deep Forest) -->
+  <path d="M5 20 C9 17, 14 18, 18 15 C22 12, 25 9, 27 8" stroke="#254735" stroke-width="2" stroke-linecap="round"/>
+  <!-- Hydrological Confluence (Field Green) -->
+  <path d="M14 6 C13 11, 16 14, 18 17 C20 20, 19 24, 21 28" stroke="#59745C" stroke-width="1.75" stroke-linecap="round"/>
+  <!-- Signal Orange Datum Point -->
+  <circle cx="23" cy="9" r="2.5" fill="#D96B43" stroke="#171916" stroke-width="1"/>
+</svg>
